@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>
+Conversation Extractor
+</title>
+
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+<h1>
+AI Conversation Extractor
+</h1>
+
+
+<textarea 
+id="history"
+placeholder="Paste conversation here..."
+></textarea>
+
+
+<button onclick="extractData()">
+Extract Information
+</button>
+
+
+<h2>
+Extracted Data
+</h2>
+
+
+<pre id="result">
+</pre>
+
+
+</div>
+
+
+<script src="{{ url_for('static', filename='js/app.js') }}">
+</script>
+
+
+</body>
+
+</html>
